@@ -22,7 +22,7 @@ All VMs run in VirtualBox on an isolated NAT Network (`solab`, 10.0.2.0/24). The
 ## Progress
 - [x] Wazuh server deployed and dashboard reachable
 - [x] Isolated lab network and Kali connectivity verified
-- [ ] Windows 11 endpoint with Wazuh agent
+- [x] Windows 11 endpoint with Wazuh agent
 - [ ] Attack simulation: port scan (T1046), brute force (T1110), suspicious PowerShell (T1059.001)
 - [ ] Custom detection rules
 - [ ] MITRE ATT&CK mapping table
